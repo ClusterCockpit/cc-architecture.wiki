@@ -1,5 +1,5 @@
 Welcome to the cc-architecture wiki!
 
 Link overview:
-(Learning From Experience)[Learning from Experience]
+[Learning from Experience](previous_experience)
 
